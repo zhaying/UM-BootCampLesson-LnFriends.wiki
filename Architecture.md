@@ -5,16 +5,16 @@
         * models
             1. users.js
         * views
-            * layouts
+            + layouts
                 1. main.handlebars
-            * partials
+            + partials
                 1. something.handlebars
         * controllers
             1. usersController.js
         * public
-            * css
+            + css
                 1. something.css
-            * js
+            + js
                 1. something.js
-            * img
+            + img
                 1. something.png
