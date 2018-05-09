@@ -1,1 +1,1 @@
-1.Tables
+1. [Tables](https://github.com/zhaying/LnFriends/wiki/Tables)
