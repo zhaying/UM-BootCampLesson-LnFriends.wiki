@@ -1,2 +1,2 @@
-+ MVC
-    -Folders
++ MVC\
+    -Folders\
