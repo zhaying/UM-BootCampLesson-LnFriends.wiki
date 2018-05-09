@@ -1,4 +1,4 @@
-* Users
+* Users\
 UserName varchar(150)\
 FirstName varchar(150)\
 LastName varchar(150)\
