@@ -1,3 +1,5 @@
-[Authentication](https://github.com/zhaying/LnFriends/wiki/Authenticaiton)
-Database Schema
+[Authentication](https://github.com/zhaying/LnFriends/wiki/Authenticaiton) \
+
+[Databases](https://github.com/zhaying/LnFriends/wiki/Databases) \
+
 UI
