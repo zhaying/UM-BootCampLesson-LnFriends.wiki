@@ -7,7 +7,7 @@ ONE Coin has MANY [Currencies]
     - CoinID varchar(150)
     - CoinName varchar(150)
     - CoinSymbol varchar(150)
-    - CurrencyID varchar(150)
+    - FiateCurrencyID varchar(150) FK
     - CoinPrice varchar(150)
     - CreatedDate (datetime)
     - LastModifiedDate (datetime)
