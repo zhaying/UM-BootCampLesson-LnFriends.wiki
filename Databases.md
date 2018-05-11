@@ -1,1 +1,1 @@
-1. [Tables](https://github.com/zhaying/LnFriends/wiki/Tables)
+1. [MySQL Tables](https://github.com/zhaying/LnFriends/wiki/Tables)
