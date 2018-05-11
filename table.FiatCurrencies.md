@@ -1,0 +1,2 @@
+    - CurrencyName varchar(150)
+    - CurrencySymbol varchar(150)
