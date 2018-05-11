@@ -1,1 +1,0 @@
-This table holds the single unit of one computer node that mines a coin.
