@@ -1,4 +1,7 @@
+# Users
 This table holds the users that have access to view the application.
+### [Tables](https://github.com/zhaying/LnFriends/wiki/Tables)
+
 + Users
     - UserName varchar(150)
     - FirstName varchar(150)
