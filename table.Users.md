@@ -1,0 +1,1 @@
+This table holds the users that have access to view the application.
