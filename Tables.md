@@ -1,13 +1,2 @@
-+ Users
-    - UserName varchar(150)
-    - FirstName varchar(150)
-    - LastName varchar(150)
-    - UserType varchar(50)
-    - Role varchar(20)
-    - CreatedDate (datetime)
-    - LastModifiedDate (datetime)
-    - LastModifiedBy (int)
-    - Deleted(bit)
-
-
-  
+users
+rigs
