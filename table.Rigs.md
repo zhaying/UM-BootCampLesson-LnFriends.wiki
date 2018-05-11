@@ -1,5 +1,5 @@
 # Rigs
-This table holds the users that have access to view the application.
+This table holds the single unit of one computer node that mines a coin.
 ONE rig has MANY [Owners,Wallets,Mining Pools,Miners]
 ### [Tables](https://github.com/zhaying/LnFriends/wiki/Tables)
 
