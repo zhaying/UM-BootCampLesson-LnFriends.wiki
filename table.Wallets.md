@@ -7,6 +7,7 @@ ONE Wallets has ONE [Coin]
     - WalletID varchar(150)
     - WalletAddress varchar(150)
     - CoinID varchar(150) FK
+    - UserID varchar(150) FK
     - CreatedDate (datetime)
     - LastModifiedDate (datetime)
     - LastModifiedBy (int)
