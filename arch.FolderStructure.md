@@ -1,3 +1,4 @@
+[Architecture](https://github.com/zhaying/LnFriends/wiki/Architecture)
 # Folder Structure
 
 + MVC
