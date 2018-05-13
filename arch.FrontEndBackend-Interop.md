@@ -1,0 +1,1 @@
+The front end will communicate with the backend through apis and the apis will deliver json to the frontend.
